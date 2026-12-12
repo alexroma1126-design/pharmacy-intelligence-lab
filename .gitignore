@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+data/predictions/
+
+# Trained models
+models/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+
+# Large generated results
+results/tables/
+results/checkpoints/
+
+# Archives
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# Backups
+*.bak
+*_backup*.py
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.nav
+*.snm
+
+# Official exam submission
+entrega/
+
+# Temporary files
+*.tmp
